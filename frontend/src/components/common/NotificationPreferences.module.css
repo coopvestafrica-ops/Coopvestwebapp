@@ -1,0 +1,43 @@
+.preferencesCard {
+  max-width: 600px;
+  margin: 24px auto;
+}
+
+.preferencesCard :global(.ant-list-item) {
+  padding: 16px 0;
+}
+
+.preferencesCard :global(.ant-list-item-meta-title) {
+  margin-bottom: 4px;
+}
+
+.preferencesCard :global(.ant-list-item-meta-description) {
+  color: rgba(0, 0, 0, 0.45);
+}
+
+.quietHours {
+  margin: 16px 0;
+  width: 100%;
+}
+
+.quietHours :global(.ant-form-item) {
+  margin-bottom: 8px;
+}
+
+.channels {
+  margin: 16px 0;
+  width: 100%;
+}
+
+.channels :global(.ant-space) {
+  width: 100%;
+}
+
+.channels :global(.ant-space-item) {
+  display: flex;
+  align-items: center;
+}
+
+:global(.ant-switch) {
+  margin-right: 12px;
+}

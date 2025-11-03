@@ -1,0 +1,42 @@
+.uploadCard {
+  max-width: 600px;
+  margin: 24px auto;
+}
+
+.uploader {
+  margin-bottom: 24px;
+}
+
+.uploader :global(.ant-upload-drag) {
+  border-radius: 8px;
+  border: 2px dashed #d9d9d9;
+}
+
+.uploader :global(.ant-upload-drag:hover) {
+  border-color: #1890ff;
+}
+
+.uploader :global(.ant-upload-drag-icon) {
+  margin-bottom: 16px;
+}
+
+.uploader :global(.ant-upload-drag-icon .anticon) {
+  color: #1890ff;
+  font-size: 48px;
+}
+
+.uploader :global(.ant-upload-text) {
+  margin: 0 0 4px;
+  color: rgba(0, 0, 0, 0.85);
+  font-size: 16px;
+}
+
+.uploader :global(.ant-upload-hint) {
+  color: rgba(0, 0, 0, 0.45);
+}
+
+.note {
+  display: block;
+  margin-top: 16px;
+  text-align: center;
+}

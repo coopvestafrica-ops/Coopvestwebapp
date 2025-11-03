@@ -1,0 +1,118 @@
+/* Custom styles */
+
+/* Animations */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideIn {
+    from { transform: translateY(-10px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+/* Global styles */
+body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+.animate-fade-in {
+    animation: fadeIn 0.3s ease-out;
+}
+
+.animate-slide-in {
+    animation: slideIn 0.4s ease-out;
+}
+
+/* Cards */
+.card-hover {
+    transition: transform 0.2s ease-in-out;
+}
+
+.card-hover:hover {
+    transform: translateY(-2px);
+}
+
+/* Custom button styles */
+.btn-primary {
+    @apply bg-indigo-600 text-white px-4 py-2 rounded-md hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2 transition-colors duration-200;
+}
+
+.btn-secondary {
+    @apply bg-gray-200 text-gray-700 px-4 py-2 rounded-md hover:bg-gray-300 focus:outline-none focus:ring-2 focus:ring-gray-400 focus:ring-offset-2 transition-colors duration-200;
+}
+
+/* Form elements */
+.form-input {
+    @apply mt-1 block w-full px-3 py-2 bg-white border border-gray-300 rounded-md text-sm shadow-sm placeholder-gray-400
+    focus:outline-none focus:border-indigo-500 focus:ring-1 focus:ring-indigo-500;
+}
+
+.form-label {
+    @apply block text-sm font-medium text-gray-700;
+}
+
+/* Status badges */
+.status-badge {
+    @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium;
+}
+
+.status-success {
+    @apply bg-green-100 text-green-800;
+}
+
+.status-warning {
+    @apply bg-yellow-100 text-yellow-800;
+}
+
+.status-error {
+    @apply bg-red-100 text-red-800;
+}
+
+/* Navigation active states */
+.nav-link-active {
+    @apply border-indigo-500 text-gray-900;
+}
+
+.nav-link-inactive {
+    @apply border-transparent text-gray-500 hover:border-gray-300 hover:text-gray-700;
+}
+
+/* Table styles */
+.table-row-hover:hover {
+    @apply bg-gray-50;
+}
+
+/* Mobile responsive adjustments */
+@media (max-width: 640px) {
+    .mobile-card {
+        @apply mx-4;
+    }
+    
+    .mobile-hidden {
+        display: none;
+    }
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+    body {
+        @apply bg-gray-900 text-white;
+    }
+    
+    .card {
+        @apply bg-gray-800 border-gray-700;
+    }
+    
+    .table {
+        @apply bg-gray-800 border-gray-700;
+    }
+    
+    .table th {
+        @apply text-gray-400;
+    }
+    
+    .table td {
+        @apply text-gray-300 border-gray-700;
+    }
+}

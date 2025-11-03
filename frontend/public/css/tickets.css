@@ -1,0 +1,135 @@
+/* Ticket status colors */
+.ticket-status {
+  padding: 0.25rem 0.75rem;
+  border-radius: 0.25rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.ticket-status-open {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+.ticket-status-in-progress {
+  background-color: #dbeafe;
+  color: #1e40af;
+}
+
+.ticket-status-resolved {
+  background-color: #dcfce7;
+  color: #166534;
+}
+
+.ticket-status-closed {
+  background-color: #f3f4f6;
+  color: #4b5563;
+}
+
+/* Ticket priority colors */
+.ticket-priority {
+  font-weight: 500;
+}
+
+.ticket-priority-urgent {
+  color: #dc2626;
+}
+
+.ticket-priority-high {
+  color: #d97706;
+}
+
+.ticket-priority-medium {
+  color: #2563eb;
+}
+
+.ticket-priority-low {
+  color: #6b7280;
+}
+
+/* Ticket list styles */
+.ticket-list {
+  display: grid;
+  gap: 1rem;
+}
+
+.ticket-card {
+  border: 1px solid #e5e7eb;
+  border-radius: 0.5rem;
+  padding: 1rem;
+  transition: all 0.2s ease-in-out;
+}
+
+.ticket-card:hover {
+  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+}
+
+/* Ticket form styles */
+.ticket-form {
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.ticket-form-group {
+  margin-bottom: 1rem;
+}
+
+.ticket-form-label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+}
+
+.ticket-attachment {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem;
+  background-color: #f3f4f6;
+  border-radius: 0.25rem;
+}
+
+.ticket-attachment-remove {
+  color: #ef4444;
+  cursor: pointer;
+}
+
+/* Comment section styles */
+.ticket-comments {
+  margin-top: 2rem;
+}
+
+.ticket-comment {
+  border-bottom: 1px solid #e5e7eb;
+  padding: 1rem 0;
+}
+
+.ticket-comment:last-child {
+  border-bottom: none;
+}
+
+.ticket-comment-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+}
+
+.ticket-comment-author {
+  font-weight: 500;
+}
+
+.ticket-comment-date {
+  color: #6b7280;
+  font-size: 0.875rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 640px) {
+  .ticket-list {
+    grid-template-columns: 1fr;
+  }
+  
+  .ticket-form {
+    padding: 0 1rem;
+  }
+}

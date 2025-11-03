@@ -1,0 +1,49 @@
+.documentsCard {
+  margin: 24px;
+}
+
+.filters {
+  margin-bottom: 24px;
+  display: flex;
+  gap: 16px;
+}
+
+.documentIcon {
+  font-size: 24px;
+  color: #1890ff;
+}
+
+:global(.ant-list-item) {
+  padding: 16px !important;
+}
+
+:global(.ant-list-item-meta-title) {
+  font-size: 16px !important;
+  margin-bottom: 8px !important;
+}
+
+:global(.ant-list-item-meta-description) {
+  color: rgba(0, 0, 0, 0.45) !important;
+}
+
+:global(.ant-list-item-action) {
+  margin-left: 48px !important;
+}
+
+:global(.ant-badge-status-text) {
+  margin-left: 8px !important;
+}
+
+:global(.ant-badge-status-dot) {
+  width: 8px !important;
+  height: 8px !important;
+}
+
+:global(.ant-list-empty-text) {
+  padding: 32px !important;
+}
+
+.expired {
+  text-decoration: line-through;
+  opacity: 0.5;
+}
